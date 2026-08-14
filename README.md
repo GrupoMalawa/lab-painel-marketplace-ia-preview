@@ -6,4 +6,5 @@ Preview estático do Painel Marketplace IA para validação visual.
 - Sem ações de escrita no Mercado Livre.
 - Dados: snapshot seguro do piloto NOVI_.
 - Build configurado com basePath do GitHub Pages.
-- Inclui ML 01 diagnóstico, ML 02 por SKU, ML 03 conteúdo/cauda longa, seed Prisma, executor simulado e detalhe de aprovação.
+- Inclui ML 01 diagnóstico, ML 02 por SKU, ML 03 conteúdo/cauda longa, rota interna read-only documentada, seed Prisma, executor simulado e detalhe de aprovação.
+- A API server-side não roda no GitHub Pages; ela existe apenas no app interno.
